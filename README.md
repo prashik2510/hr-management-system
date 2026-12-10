@@ -1,59 +1,68 @@
-# HrManagementSystem
+# HR Management System
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+A responsive and functional HR Management System built using Angular, TypeScript, CSS and JSON Server.
 
-## Development server
+## 🚀 Features
 
-To start a local development server, run:
+- Dashboard with employee and leave statistics
+- Employee Management (Add, View, Edit, Delete)
+- Leave Management
+- Leave status tracking (Pending / Approved)
+- REST API integration using JSON Server
+- Responsive user interface
+- Dynamic donut charts for employee distribution and leave status
+
+## 🛠️ Technologies Used
+
+- Angular
+- TypeScript
+- HTML5
+- CSS3
+- JSON Server
+- REST API
+
+## 📂 Project Setup
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/prashik2510/hr-management-system.git
+```
+
+**2. Navigate to the project folder**
+
+```bash
+cd hr-management-system
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start JSON Server**
+
+```bash
+npx json-server --watch db.json
+```
+
+**5. Start Angular**
+
+Open another terminal and run:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+**6. Open in browser**
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```text
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 👨‍💻 Author
 
-```bash
-ng generate --help
-```
+Prashik Patil
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+GitHub: https://github.com/prashik2510
