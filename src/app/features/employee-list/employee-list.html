@@ -1,0 +1,41 @@
+<h2>Employee List</h2>
+
+<form [formGroup]="employeeForm" (ngSubmit)="saveEmployee()">
+    <input placeholder="Name" formControlName="name" />
+    <input placeholder="Email" formControlName="email" />
+    <input placeholder="Role" formControlName="role" />
+    <input placeholder="Department" formControlName="department" />
+    
+    <button type="submit">
+        {{ selectedEmployeeID() === null ? 'Add Employee' : 'Update Employee' }}
+    </button>
+
+    @if (selectedEmployeeID() !== null) {
+        <button class="cancel" type="button" (click)="cancelEdit()">Cancel</button>
+    }
+</form>
+
+<table class="table">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Role</th>
+        <th>Department</th>
+        <th>Actions</th>
+    </tr>
+
+    @for (emp of employees(); track emp.id) {
+    <tr>
+        <td>{{ emp.name }}</td>
+        <td>{{ emp.email }}</td>
+        <td>{{ emp.role }}</td>
+        <td>{{ emp.department }}</td>
+        <td>
+            <button (click)="editEmployee(emp)">Edit</button>
+            <button class="delete" (click)="deleteEmployee(emp.id)">Delete</button>
+        </td>
+    </tr>
+    }
+</table>
+
+

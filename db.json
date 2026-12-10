@@ -1,0 +1,40 @@
+{
+  "employees": [
+    {
+      "name": "Yash",
+      "email": "yash@gmail.com",
+      "role": "Developer",
+      "department": "IT",
+      "id": "1"
+    },
+    {
+      "name": "Bhushan",
+      "email": "bhu1@gmail.com",
+      "role": "Testing",
+      "department": "CS",
+      "id": "QuQRC4sy5RI"
+    },
+    {
+      "name": "Utkarsh",
+      "email": "utk2@gmail.com",
+      "role": "Sales",
+      "department": "Marketing",
+      "id": "kXA7Y75S-OU"
+    }
+  ],
+  "Leaves": [
+    {
+      "id": "1",
+      "employee": "Yash",
+      "reason": "Vacation",
+      "status": "Pending"
+    },
+    {
+      "id": "2",
+      "employee": "Utkarsh",
+      "reason": "Travel",
+      "status": "Approved"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
